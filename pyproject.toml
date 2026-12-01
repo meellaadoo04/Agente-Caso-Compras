@@ -1,0 +1,32 @@
+# Configuración del paquete Python y de sus dependencias.
+# Se usa el layout src/ para separar el código instalable de los datos y las pruebas.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caso-compras"
+version = "0.1.0"
+description = "Prueba técnica de asistente conversacional para tramitar compras"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic>=2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "httpx",
+]
+azure = [
+    "openai",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

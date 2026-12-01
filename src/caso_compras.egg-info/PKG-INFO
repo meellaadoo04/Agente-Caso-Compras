@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: caso-compras
+Version: 0.1.0
+Summary: Prueba técnica de asistente conversacional para tramitar compras
+Requires-Python: >=3.11
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pydantic>=2
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: httpx; extra == "dev"
+Provides-Extra: azure
+Requires-Dist: openai; extra == "azure"

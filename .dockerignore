@@ -1,0 +1,9 @@
+# Archivos locales que no deben entrar en la imagen Docker.
+.venv
+.git
+.gitignore
+.pytest_cache
+__pycache__
+*.db
+.terraform
+infra

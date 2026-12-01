@@ -1,0 +1,6 @@
+# Archivos locales, bases de datos y cachés que no deben versionarse.
+*.db
+.terraform/
+.pytest_cache/
+__pycache__/
+.venv/
